@@ -1,5 +1,3 @@
-# Welcome to the UChicago Data Science 1 and 2 Textbook Wiki!
-
 If you are a collaborator, see instructions on authoring content below. If you are interested in using the textbook for your course and have questions, please contact Amanda Jotte at akube@uchicago.edu.
 
 ## Authoring Content

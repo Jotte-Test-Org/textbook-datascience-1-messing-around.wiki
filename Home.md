@@ -49,16 +49,19 @@ In addition:
 Where possible, special content blocks including algorithms, tips, notes, etc should be used. 
 
 A note or tip can be added to a markdown cell using:
-
+```
 :::{note}
 Content goes here, written in _Markdown_
 :::
+```
 
 or
 
+```
 :::{tip}
 Content goes here, written in _Markdown_
 :::
+```
 
 additional blocks types (warning, danger, information, see also, etc) or custom blocks can be added following instructions [here](https://jupyterbook.org/en/stable/content/content-blocks.html#notes-warnings-and-other-admonitions).
 
@@ -97,19 +100,15 @@ Maximum function: Returns the maximum of the given inputs.
 ## `min(...)`
 Minimum function: Returns the minimum of the given inputs.
 ```
+
 or
+
 ```
 ## Modulo / Mod / Modulus
 The **modulo operation** (`%` in python) finds the remainder after division of one number by another.
-```python
-7 % 3  # returns 1 because 7 divided by 3 is 2 with a remainder of 1
-```
 
 ## Floor Division
 Division where the result is rounded down to the nearest whole number
-```python
-7 // 3  # returns 2 because 7 divided by 3 is 2.3 which is rounded down to 2
-```
 ```
 
 ## Writing and Editing Workflow

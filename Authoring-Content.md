@@ -1,14 +1,10 @@
-If you are a collaborator, see instructions on authoring content below. If you are interested in using the textbook for your course and have questions, please contact Amanda Jotte at akube@uchicago.edu.
-
-## Authoring Content
-
 This textbook is a collaborative effort between faculty and teaching staff at the University of Chicago. To ensure that the finished result is cohesive, please follow the instructions below.
 
-### Setting Up
+## Setting Up
 
 To author content, you will need Python version 3.9 or greater and the ability to edit Jupyter Notebooks (using Jupyter Lab, VSCode, or another IDE). You should clone this repository and create a new branch for your edits. Using separate branches for each section, chapter, etc that you are writing will make it easier to keep track of changes and minimize merge conflicts.
 
-### File Structure
+## File Structure
 
 The `textbook` directory contains numbered directories (ie 01, 02, 03). Each of these refers to a chapter of the textbook. Every chapter directory should have an introduction file (either .md or .ipynb) that introduces students to the concepts that will be covered in that chapter. Each chapter directory should contain have additional directories for sections of the chapter (ie 1, 2, 3). Files within those directories should be .md or .ipynb files that contain the content of those sections. If necessary, this nested structure can continue for subsections etc.
 
@@ -25,7 +21,7 @@ Any necessary data and images should be places in the `data` and `images` direct
 
 Any chapter which introduces new terms or coding concepts should also include the files `chapter{number}-glossary.md` and `chapter{number}-code-glossary.md` at the top level of the chapter directory. See below for how to structure these files.
 
-### General Style
+## General Style
 
 Chapters should be written at a beginner level and use Chicago- or UChicago-related examples or branding where possible. Coding examples should be interspersed among the writing and comments should be used in any long code blocks to help orient the students to what the code is doing.
 
@@ -42,7 +38,7 @@ In addition:
 - Libraries, function names, variable names, and other code should be written with backticks (ie `str.lower()`).
 - Citations should be in footnotes and in MLA format.
 
-### Special Content
+## Special Content
 
 Where possible, special content blocks including algorithms, tips, notes, etc should be used. 
 
@@ -87,7 +83,7 @@ When introducing proofs, theorems, algorithms, etc., use the appropriate instruc
 
 Use proper references in text to help student navigate back to the algorithms or equations used.
 
-### Glossary Files
+## Glossary Files
 
 To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. The format should be: h2 header, term, newline, definition, newline. For example, 
 

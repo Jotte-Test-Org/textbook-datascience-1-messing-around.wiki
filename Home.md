@@ -91,7 +91,7 @@ Use proper references in text to help student navigate back to the algorithms or
 
 ### Glossary Files
 
-To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. The format should be: h2 header, term, newline, definition newline. For example, 
+To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. The format should be: h2 header, term, newline, definition, newline. For example, 
 
 ```
 ## `max(...)`
@@ -122,8 +122,11 @@ After the meeting, you should address comments and create another pull request w
 ## Useful Links
 
 [Textbook Draft]()
+
 [Official Release]()
+
 [Jupyter Book Guide](https://jupyterbook.org/en/stable/content/index.html)
+
 [Google Drive](https://drive.google.com/drive/folders/1VBqZA7PrlEtl89mOz2tj-LAy4WKii4FH?usp=drive_link)
 
 ## Questions?
